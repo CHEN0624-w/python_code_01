@@ -5,3 +5,8 @@ joke_evaluation="Isn't that joke so funny?! {}"   #定义了一个字符串。�
 
 print(joke_evaluation.format(hilarious))        #使用.format(hilarious)将hilarious的值False填入字符串{}的位置
 #与直接输入的区别？  详见ex06_exp01
+
+#不提前定义变量也可使用
+print("Mary has a little lamb.")
+print("Its fleece was white as {}.".format('snow'))
+print("Its fleece was white as {}.".format(10))
